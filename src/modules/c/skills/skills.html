@@ -1,0 +1,21 @@
+<template>
+  <section class="skills" id="skills">
+    <div class="section-head">
+      <span class="section-eyebrow">Areas of Expertise</span>
+      <h2>What she builds with</h2>
+    </div>
+
+    <div class="grid">
+      <template for:each={groups} for:item="group">
+        <div class="group" key={group.id}>
+          <p class="group-name">{group.name}</p>
+          <div class="chips">
+            <template for:each={group.chips} for:item="chip">
+              <span class="chip" key={chip}>{chip}</span>
+            </template>
+          </div>
+        </div>
+      </template>
+    </div>
+  </section>
+</template>

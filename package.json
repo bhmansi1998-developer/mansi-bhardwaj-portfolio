@@ -1,0 +1,25 @@
+{
+  "name": "mansi-bhardwaj-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio for Mansi Bhardwaj, Salesforce Developer — built with LWC Open Source",
+  "scripts": {
+    "start": "webpack serve --mode development --open",
+    "build": "webpack --mode production",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@lwc/module-resolver": "^6.6.0",
+    "css-loader": "^6.10.0",
+    "style-loader": "^3.3.4",
+    "gh-pages": "^6.1.1",
+    "html-webpack-plugin": "^5.6.0",
+    "lwc-webpack-plugin": "^3.1.0",
+    "webpack": "^5.91.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.0.4"
+  },
+  "dependencies": {
+    "lwc": "^6.6.0"
+  }
+}

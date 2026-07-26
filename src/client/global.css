@@ -1,0 +1,51 @@
+:root {
+  /* Palette — "integration flow" direction: deep graphite base, amber = automation/action, teal = data/connection */
+  --bg: #12141C;
+  --surface: #1A1E29;
+  --surface-raised: #212637;
+  --border: #2B3145;
+  --text-primary: #EDEEF3;
+  --text-muted: #9BA1B4;
+  --text-faint: #666D82;
+  --accent-amber: #E8A33D;
+  --accent-amber-dim: #6b5228;
+  --accent-teal: #4FD1C5;
+  --accent-teal-dim: #1f4643;
+
+  --font-display: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+
+  --max-width: 1080px;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--accent-amber-dim);
+  color: var(--text-primary);
+}
+
+a { color: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

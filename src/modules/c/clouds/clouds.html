@@ -1,0 +1,17 @@
+<template>
+  <section class="clouds" id="clouds">
+    <div class="section-head">
+      <span class="section-eyebrow">Platforms</span>
+      <h2>Clouds she delivers on</h2>
+    </div>
+
+    <div class="grid">
+      <template for:each={clouds} for:item="cloud">
+        <div class="card" key={cloud.id}>
+          <p class="name">{cloud.name}</p>
+          <p class="desc">{cloud.description}</p>
+        </div>
+      </template>
+    </div>
+  </section>
+</template>

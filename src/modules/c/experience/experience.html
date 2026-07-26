@@ -1,0 +1,48 @@
+<template>
+  <section class="experience" id="experience">
+    <div class="section-head">
+      <span class="section-eyebrow">Related List</span>
+      <h2>Experience</h2>
+    </div>
+
+    <div class="rail">
+      <template for:each={roles} for:item="role">
+        <article class="record" key={role.id}>
+          <div class="rail-marker">
+            <span class="dot"></span>
+          </div>
+
+          <div class="record-card">
+            <div class="record-top">
+              <div>
+                <h3>{role.title}</h3>
+                <p class="company">{role.company} · {role.location}</p>
+              </div>
+              <div class="dates-col">
+                <span class="dates">{role.dates}</span>
+                <template if:true={role.current}>
+                  <span class="badge">Current</span>
+                </template>
+              </div>
+            </div>
+
+            <ul class="bullets">
+              <template for:each={role.bullets} for:item="bullet">
+                <li key={bullet}>{bullet}</li>
+              </template>
+            </ul>
+
+            <div class="highlights">
+              <p class="highlights-label">Key Project Highlights</p>
+              <ol>
+                <template for:each={role.highlights} for:item="highlight" for:index="idx">
+                  <li key={highlight}>{highlight}</li>
+                </template>
+              </ol>
+            </div>
+          </div>
+        </article>
+      </template>
+    </div>
+  </section>
+</template>

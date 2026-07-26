@@ -1,0 +1,25 @@
+<template>
+  <section class="education" id="education">
+    <div class="section-head">
+      <span class="section-eyebrow">Education</span>
+      <h2>Background</h2>
+    </div>
+
+    <div class="list">
+      <template for:each={entries} for:item="entry">
+        <div class="row" key={entry.id}>
+          <div class="row-main">
+            <p class="degree">{entry.degree}</p>
+            <p class="school">{entry.school}</p>
+          </div>
+          <div class="row-side">
+            <span class="dates">{entry.dates}</span>
+            <template if:true={entry.note}>
+              <span class="note">{entry.note}</span>
+            </template>
+          </div>
+        </div>
+      </template>
+    </div>
+  </section>
+</template>
